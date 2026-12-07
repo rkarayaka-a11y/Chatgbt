@@ -50,3 +50,10 @@ button:active{transform:translateY(1px)}
 .mode-row{gap:10px}
 .mode-row .mode{border-radius:12px;min-height:44px}
 @media(max-width:520px){main{padding-left:12px;padding-right:12px}.study{padding:15px}.actions{flex-wrap:wrap}.actions button{flex:1 1 auto}.next-action{width:100%}.choices{gap:10px}}
+
+/* Favori yıldızları ve filtreler */
+.study-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.favorite-toggle{flex:0 0 auto;width:42px;height:42px;border:1px solid var(--line);border-radius:50%;background:#fffaf3;color:#9a8f87;font-size:27px;line-height:1;cursor:pointer}
+.favorite-toggle.is-favorite{color:#d58a16;background:#fff3d7;border-color:#e8c77f}
+.toolbar select{min-width:0}
+@media(max-width:520px){#words .toolbar,#sentences .toolbar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}#words .toolbar select:last-child,#sentences .toolbar select:last-child{grid-column:1/-1}}
