@@ -190,7 +190,7 @@ async function fetchTatoeba(term,container,kind="word",turkishTerm=""){
   cache[cacheKey]=result;saveTatoebaCache(cache);mergeRows(result);renderTatoebaRows(box,result,kind);
  }catch(err){
   if(Array.isArray(cached)&&cached.length){mergeRows(cached);renderTatoebaRows(box,cached,kind);return}
-  box.innerHTML=`<p class="muted">${esc(err.message)} Daha sonra yeniden deneyebilir veya <a target="_blank" rel="noopener" href="https://tatoeba.org/en/sentences/search?query=${encodeURIComponent(term)}">Tatoeba’da arayabilirsin.</a></p>`;
+  box.innerHTML=`<p class="muted">${esc(err.message)} Daha sonra yeniden deneyebilir veya <a target="_blank" rel="noopener" href="https://tatoeba.org/en/sentences/search?query=${encodeURIComponent(term)}">Tatoeba’da arayabilirsin.</a></p><button type="button" class="outline" id="retryTatoeba">Yeniden dene</button>`;const retry=box.querySelector("#retryTatoeba");if(retry)retry.onclick=()=>fetchTatoeba(term,container,kind,turkishTerm);
  }
 }
 
