@@ -1,4 +1,4 @@
-const $=s=>document.querySelector(s), $=s=>[...document.querySelectorAll(s)];
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const THEME_KEY="de_color_theme_v1";
 function applyTheme(theme,save=true){const allowed=["cream","blue","green","lavender"];const value=allowed.includes(theme)?theme:"cream";document.body.dataset.theme=value;const picker=$("#colorTheme");if(picker&&picker.value!==value)picker.value=value;if(save)try{localStorage.setItem(THEME_KEY,value)}catch{}}
 const seedWords=[
