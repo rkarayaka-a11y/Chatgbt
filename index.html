@@ -27,14 +27,14 @@
 
 <section id="words" class="page">
 <div class="page-head"><div><span class="eyebrow">KELİME DAĞARCIĞI</span><h2>Kelime çalışması</h2><p>Kelimeyi öğren, cümle içinde gör, sonra kendini dene.</p></div></div>
-<div class="toolbar"><select id="wordLevel"><option value="all">Tüm seviyeler</option><option>A1</option><option>A2</option><option>B1</option></select><select id="wordDirection"><option value="de-tr">Almanca → Türkçe</option><option value="tr-de">Türkçe → Almanca</option></select><select id="wordFavoriteFilter"><option value="all">Tüm kelimeler</option><option value="favorites">★ Yalnızca favoriler</option></select></div>
+<div class="toolbar"><select id="wordLevel"><option value="all">Tüm seviyeler</option><option>A1</option><option>A2</option><option>B1</option></select><select id="wordDirection"><option value="de-tr">Almanca → Türkçe</option><option value="tr-de">Türkçe → Almanca</option></select><select id="wordFavoriteFilter"><option value="all">Tüm kelimeler</option><option value="favorites">★ Yalnızca favoriler</option></select><button type="button" class="shuffle-button" id="shuffleWords" title="Kelimeleri karıştır" aria-label="Kelimeleri karıştır">🔀</button></div>
 <div class="mode-row"><button class="mode active" data-mode="teach" data-target="word">Öğretme</button><button class="mode" data-mode="test" data-target="word">Test</button></div>
 <div class="card study" id="wordCard"></div>
 </section>
 
 <section id="sentences" class="page">
 <div class="page-head"><div><span class="eyebrow">CÜMLE KURMA</span><h2>Cümle çalışması</h2><p>Almanca düşünmeyi ve doğru cümle kurmayı öğren.</p></div></div>
-<div class="toolbar"><select id="sentenceLevel"><option value="all">Tüm seviyeler</option><option>A1</option><option>A2</option><option>B1</option></select><select id="sentenceDirection"><option value="de-tr">Almanca → Türkçe</option><option value="tr-de">Türkçe → Almanca</option></select><select id="sentenceFavoriteFilter"><option value="all">Tüm cümleler</option><option value="favorites">★ Yalnızca favoriler</option></select></div>
+<div class="toolbar"><select id="sentenceLevel"><option value="all">Tüm seviyeler</option><option>A1</option><option>A2</option><option>B1</option></select><select id="sentenceDirection"><option value="de-tr">Almanca → Türkçe</option><option value="tr-de">Türkçe → Almanca</option></select><select id="sentenceFavoriteFilter"><option value="all">Tüm cümleler</option><option value="favorites">★ Yalnızca favoriler</option></select><button type="button" class="shuffle-button" id="shuffleSentences" title="Cümleleri karıştır" aria-label="Cümleleri karıştır">🔀</button></div>
 <div class="mode-row"><button class="mode active" data-mode="teach" data-target="sentence">Öğretme</button><button class="mode" data-mode="test" data-target="sentence">Test</button></div>
 <div class="card study" id="sentenceCard"></div>
 </section>
@@ -85,6 +85,7 @@
 <section id="import" class="page">
 <div class="page-head"><div><span class="eyebrow">KİŞİSEL İÇERİĞİN</span><h2>Excel ve ayarlar</h2><p>Kendi kelime ve cümle listenle çalış.</p></div></div>
 <div class="card"><h3>Excel dosyanı yükle</h3><p>Dosyada Kelimeler ve Cümleler adlı iki sayfa kullanabilirsin. Sütun başlıkları: Almanca, Türkçe, Seviye, Artikel, Çoğul. Cümle sayfasında Almanca, Türkçe, Seviye.</p><label class="upload">📄 Excel dosyası seç<input type="file" id="excelFile" accept=".xlsx,.xls,.csv"></label><p id="uploadStatus" class="muted">Dosyan yalnızca bu tarayıcıda işlenir ve içerikler cihazında saklanır.</p><button class="outline" id="downloadTemplate">Örnek Excel şablonunu indir</button></div>
+<div class="card"><h3>Görünüm renkleri</h3><p>Uygulamanın renk temasını seç. Tercihin bu cihazda saklanır.</p><label>Renk teması<select id="colorTheme"><option value="cream">Sıcak krem</option><option value="blue">Açık mavi</option><option value="green">Yumuşak yeşil</option><option value="lavender">Lavanta</option></select></label></div>
 <div class="card"><h3>Alıştırma ayarları</h3><label> Soru şekli<select id="questionType"><option value="mixed">Karışık</option><option value="choice">Seçmeli</option><option value="write">Anlamını yaz</option><option value="order">Sıralama</option><option value="listen">Dinle-yaz</option><option value="repeat">Tekrar</option></select></label><p class="muted">Soru şekli, ilgili bölümdeki testlerde kullanılır.</p></div>
 <div class="card"><h3>Yedekleme</h3><p>İlerleme bilgilerini başka telefona taşımak için dışa aktarabilirsin.</p><button class="outline" id="exportData">İlerlemeyi indir</button><button class="danger" id="resetData">İstatistikleri sıfırla</button></div>
 </section>
